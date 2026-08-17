@@ -1,4 +1,4 @@
-ENVIRONMENT=development
-BASE_URL=https:/$()/dev.puja-guru.com
-APP_NAME=Pujaguru-dev
-RAZORPAY_KEY=rzp_test_Ruxoff4VYGgcs7
+ENVIRONMENT=production
+BASE_URL=https:/$()/puja-guru.com
+APP_NAME=PujaGuru-Hub
+RAZORPAY_KEY=rzp_live_RbxpUmXqeEDklf

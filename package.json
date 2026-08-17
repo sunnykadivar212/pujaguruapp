@@ -9,10 +9,10 @@
     "ios": "ENVFILE=.env.development react-native run-ios --scheme 'PujaGuruApp-Development'",
     "ios:prod": "ENVFILE=.env.production react-native run-ios --scheme 'PujaGuruApp-Production'",
     "clean": "cd android && ./gradlew clean && cd ..",
-    "apk": "ENVFILE=.env.development cd android && ./gradlew assembleRelease && cd ..",
-    "apk:prod": "ENVFILE=.env.production cd android && ./gradlew assembleRelease && cd ..",
-    "aab": "ENVFILE=.env.development cd android && ./gradlew bundleDebug && cd ..",
-    "aab:prod": "ENVFILE=.env.production cd android && ./gradlew bundleRelease && cd ..",
+    "apk": "cd android && ENVFILE=.env.development ./gradlew assembleRelease && cd ..",
+    "apk:prod": "cd android && ENVFILE=.env.production ./gradlew assembleRelease && cd ..",
+    "aab": "cd android && ENVFILE=.env.development ./gradlew bundleDebug && cd ..",
+    "aab:prod": "cd android && ENVFILE=.env.production ./gradlew bundleRelease && cd ..",
     "firebase-emulator": "firebase emulators:start --only auth",
     "dev": "concurrently \"firebase emulators:start --only auth\" \"ENVFILE=.env.development react-native start\"",
     "ios:dev": "concurrently \"firebase emulators:start --only auth\" \"npm run ios\"",
@@ -155,5 +155,6 @@
     "uuid": "11.1.1",
     "ws": "7.5.11",
     "yaml": "2.8.3"
-  }
+  },
+  "packageManager": "yarn@3.6.4+sha512.e70835d4d6d62c07be76b3c1529cb640c7443f0fe434ef4b6478a5a399218cbaf1511b396b3c56eb03bc86424cff2320f6167ad2fde273aa0df6e60b7754029f"
 }
